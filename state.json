@@ -2,7 +2,17 @@
   "broken": false,
   "fail_count": 0,
   "last_heartbeat": "2026-12-01",
-  "last_run": "2026-12-02T10:03:48+00:00",
-  "listings": {},
+  "last_run": "2026-12-02T12:17:04+00:00",
+  "listings": {
+    "1831127154912187491": {
+      "details": "5 bedrooms \u00b7 7 beds \u00b7 4 baths",
+      "id": "1831127154912187491",
+      "last_seen": "2026-12-02T12:17:04+00:00",
+      "name": "Lakefront Palace w/ Pool, Arcade, Sleeps 14+",
+      "price": 1196,
+      "rating": "New",
+      "type": "Home in Indio"
+    }
+  },
   "started": true
 }
