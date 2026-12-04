@@ -2,7 +2,17 @@
   "broken": false,
   "fail_count": 0,
   "last_heartbeat": "2026-12-03",
-  "last_run": "2026-12-04T07:22:31+00:00",
-  "listings": {},
+  "last_run": "2026-12-04T08:50:14+00:00",
+  "listings": {
+    "41669391": {
+      "details": "4 bedrooms \u00b7 6 beds \u00b7 2 baths",
+      "id": "41669391",
+      "last_seen": "2026-12-04T08:50:14+00:00",
+      "name": "Modern Escape, La Quinta Cove (#259116, 4 BR)",
+      "price": 4140,
+      "rating": "4.99 (126)",
+      "type": "Home in La Quinta"
+    }
+  },
   "started": true
 }
