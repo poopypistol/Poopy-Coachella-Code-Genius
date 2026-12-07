@@ -2,17 +2,7 @@
   "broken": false,
   "fail_count": 0,
   "last_heartbeat": "2026-12-06",
-  "last_run": "2026-12-07T02:26:58+00:00",
-  "listings": {
-    "16687495": {
-      "details": "3 bedrooms \u00b7 4 beds \u00b7 2 baths",
-      "id": "16687495",
-      "last_seen": "2026-12-06T20:58:30+00:00",
-      "name": "Coachella 2 Bed 2 Bath Suite sleeps 6!",
-      "price": 2311,
-      "rating": "new",
-      "type": "Condo in Indio"
-    }
-  },
+  "last_run": "2026-12-07T11:59:30+00:00",
+  "listings": {},
   "started": true
 }
