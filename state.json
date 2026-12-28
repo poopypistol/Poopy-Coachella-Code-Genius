@@ -2,16 +2,16 @@
   "broken": false,
   "fail_count": 0,
   "last_heartbeat": "2026-12-27",
-  "last_run": "2026-12-28T03:21:54+00:00",
+  "last_run": "2026-12-28T12:15:33+00:00",
   "listings": {
-    "1849569919097059525": {
-      "details": "2 bedrooms \u00b7 4 beds \u00b7 2 baths",
-      "id": "1849569919097059525",
-      "last_seen": "2026-12-27T23:38:28+00:00",
-      "name": "Perfect 2BD in Desert Springs Villas II",
-      "price": 1924,
-      "rating": "New",
-      "type": "Apartment in Palm Desert"
+    "1003694379139891613": {
+      "details": "2 bedrooms \u00b7 4 beds \u00b7 1 bath",
+      "id": "1003694379139891613",
+      "last_seen": "2026-12-28T12:15:33+00:00",
+      "name": "2BR Golf Oasis, Multiple Pools, Hot Tub",
+      "price": 3906,
+      "rating": "new",
+      "type": "Apartment in Indio"
     }
   },
   "started": true
