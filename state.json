@@ -1,17 +1,17 @@
 {
   "broken": false,
   "fail_count": 0,
-  "last_heartbeat": "2026-12-27",
-  "last_run": "2026-12-28T12:15:33+00:00",
+  "last_heartbeat": "2026-12-28",
+  "last_run": "2026-12-28T22:45:05+00:00",
   "listings": {
-    "1003694379139891613": {
-      "details": "2 bedrooms \u00b7 4 beds \u00b7 1 bath",
-      "id": "1003694379139891613",
-      "last_seen": "2026-12-28T12:15:33+00:00",
-      "name": "2BR Golf Oasis, Multiple Pools, Hot Tub",
-      "price": 3906,
+    "844963918710591931": {
+      "details": "3 bedrooms \u00b7 4 beds \u00b7 1.5 baths",
+      "id": "844963918710591931",
+      "last_seen": "2026-12-28T22:45:05+00:00",
+      "name": "Coachella home with pool",
+      "price": 4250,
       "rating": "new",
-      "type": "Apartment in Indio"
+      "type": "Home in Coachella"
     }
   },
   "started": true
